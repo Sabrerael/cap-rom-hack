@@ -913,3 +913,14 @@ const struct Tileset gTileset_CastleTownTotGym =
     .metatileAttributes = gMetatileAttributes_CastleTownTotGym,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_Route12 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Route12,
+    .palettes = gTilesetPalettes_Route12,
+    .metatiles = gMetatiles_Route12,
+    .metatileAttributes = gMetatileAttributes_Route12,
+    .callback = NULL,
+};

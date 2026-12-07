@@ -1774,7 +1774,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 /***** Route 12 Trainers *****/
 
 === TRAINER_SHEILA ===
-Name: SHEILA
+Name: Sheila
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -1782,12 +1782,20 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
+Swirlix
+Level Modifier: 3
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Spritzee
+Level Modifier: 3
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Alcremie
 Level Modifier: 1
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_SHIRLEY ===
-Name: SHIRLEY
+Name: Shirley
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -1795,12 +1803,16 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Numel
+Froslass
+Level Modifier: 1
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Jynx
 Level Modifier: 1
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_JESSICA_1 ===
-Name: JESSICA
+Name: Jessica
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -1808,16 +1820,20 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Kecleon
-Level Modifier: 1
+Delcatty
+Level Modifier: 3
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
-Seviper
+Herdier
+Level Modifier: 2
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Blissey
 Level Modifier: 1
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_TIFFANY ===
-Name: TIFFANY
+Name: Tiffany
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -1825,33 +1841,49 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Carvanha
-Level Modifier: 1
+Spheal
+Level Modifier: 4
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
-Sharpedo
+Spheal
+Level Modifier: 4
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Spheal
+Level Modifier: 4
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Amaura
+Level Modifier: 3
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Eiscue
 Level Modifier: 1
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_EDWIN_1 ===
-Name: EDWIN
-Class: Collector
-Pic: Collector
+Name: Edwin
+Class: Kindler
+Pic: Kindler
 Gender: Male
 Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Lombre
-Level Modifier: 1
+Carkol
+Level Modifier: 2
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
-Nuzleaf
+Torkoal
+Level Modifier: 2
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Magcargo
 Level Modifier: 1
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_HECTOR ===
-Name: HECTOR
+Name: Hector
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -1859,16 +1891,24 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Zangoose
-Level Modifier: 1
+Cetoddle
+Level Modifier: 3
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
-Seviper
+Vanillite
+Level Modifier: 3
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Delibird
+Level Modifier: 2
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Frosmoth
 Level Modifier: 1
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_KEIGO ===
-Name: KEIGO
+Name: Keigo
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -1876,16 +1916,20 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move / Try To Faint
 
-Koffing
-Level Modifier: 1
+Sneasel
+Level Modifier: 3
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
-Ninjask
+Whirlipede
+Level Modifier: 3
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Spidops
 Level Modifier: 1
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_RILEY ===
-Name: RILEY
+Name: Riley
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -1893,12 +1937,20 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move / Try To Faint
 
-Nincada
-Level Modifier: 1
+Koffing
+Level Modifier: 4
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 Koffing
-Level Modifier: 1
+Level Modifier: 4
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Golbat
+Level Modifier: 2
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Doublade
+Level Modifier: 2
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 /***** Route 13 Trainers *****/
